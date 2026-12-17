@@ -9,6 +9,11 @@
         <img id="profile-portrait" class="academic-portrait" src="{{ .imageUrl | relURL }}"
             alt="{{ .imageTitle | default site.Title }}" width="160" height="160" fetchpriority="high">
         <div class="academic-bio">{{ .subtitle | markdownify }}</div>
+        <p class="conference-announcement">
+            I am organizing the
+            <span class="conference-name"><a href="https://princeton-econ-phd-conference.github.io">Princeton Econ PhD Conference</a>!</span>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdpZgL5Ut3JihEeU3kY5uPis_keSryCtgFdO9Hrr-Tvr5UQPA/viewform">Submit your paper</a>, deadline&nbsp;January&nbsp;31.
+        </p>
         {{ end }}
         <nav class="academic-contact" aria-label="Contact and profiles">
             {{ range site.Params.socialIcons }}

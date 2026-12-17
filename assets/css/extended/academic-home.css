@@ -69,6 +69,31 @@
     text-decoration: none;
 }
 
+.conference-announcement {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid var(--accent-muted);
+    color: var(--accent);
+    font-size: 16px;
+    font-weight: 650;
+    line-height: 1.5;
+    letter-spacing: -0.2px;
+}
+
+.conference-name {
+    display: block;
+    font-weight: 700;
+    font-size: 18px;
+    margin: 1px 0 6px;
+    text-wrap: balance;
+}
+
+.conference-announcement a {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+
 .academic-contact {
     display: flex;
     flex-wrap: wrap;
